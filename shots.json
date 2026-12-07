@@ -1,0 +1,86 @@
+{
+ "duration_s": 64.758,
+ "flash": [
+  126,
+  130
+ ],
+ "fps": 30,
+ "note": "1 hook golden flight capsule, 2 camp coop France, 3 Argonne forest trapped, 4 own artillery distant, 5 Whittlesey note, 6 capsule tied, 7 rise shot fall climb, 8 luckily/unluckily dangling leg golden flight, 9 25mi home golden, 10 text-message home analogy, 11 HQ note shelling stops, 12 194 walk out golden, 13 Croix de Guerre medics golden, 14 museum Smithsonian, 15 golden callback flight",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 126
+  },
+  {
+   "id": 2,
+   "a": 126,
+   "b": 266
+  },
+  {
+   "id": 3,
+   "a": 266,
+   "b": 416
+  },
+  {
+   "id": 4,
+   "a": 416,
+   "b": 548
+  },
+  {
+   "id": 5,
+   "a": 548,
+   "b": 700
+  },
+  {
+   "id": 6,
+   "a": 700,
+   "b": 812
+  },
+  {
+   "id": 7,
+   "a": 812,
+   "b": 960
+  },
+  {
+   "id": 8,
+   "a": 960,
+   "b": 1121
+  },
+  {
+   "id": 9,
+   "a": 1121,
+   "b": 1222
+  },
+  {
+   "id": 10,
+   "a": 1222,
+   "b": 1366
+  },
+  {
+   "id": 11,
+   "a": 1366,
+   "b": 1469
+  },
+  {
+   "id": 12,
+   "a": 1469,
+   "b": 1579
+  },
+  {
+   "id": 13,
+   "a": 1579,
+   "b": 1692
+  },
+  {
+   "id": 14,
+   "a": 1692,
+   "b": 1800
+  },
+  {
+   "id": 15,
+   "a": 1800,
+   "b": 1943
+  }
+ ]
+}

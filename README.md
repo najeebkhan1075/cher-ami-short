@@ -1,0 +1,4 @@
+# Cher Ami short
+Queue-3 #20 (LAST) cartoon 3D short: Cher Ami, WWI homing pigeon — Lost Battalion trapped in the Argonne Forest Oct 1918, own artillery shelling them, Whittlesey's note in a leg capsule, shot and fell then climbed back, flew 25 miles in 25 minutes with wounded leg dangling, shelling stopped, 194 men walked out, Croix de Guerre, died 1919, rests at the Smithsonian. Text-message-with-wings analogy. Uplifting, war gentle, no graphic detail.
+Composition CherAmiShort, 1943 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/cher-ami-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/cher-ami-short (no workflow files in repo push).

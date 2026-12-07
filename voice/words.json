@@ -1,0 +1,1102 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.085
+ },
+ {
+  "word": "wounded",
+  "start": 0.125,
+  "end": 0.463
+ },
+ {
+  "word": "pigeon",
+  "start": 0.503,
+  "end": 0.799
+ },
+ {
+  "word": "flew",
+  "start": 0.839,
+  "end": 1.05
+ },
+ {
+  "word": "twenty-five",
+  "start": 1.09,
+  "end": 1.597
+ },
+ {
+  "word": "miles",
+  "start": 1.637,
+  "end": 1.891
+ },
+ {
+  "word": "and",
+  "start": 1.931,
+  "end": 2.1
+ },
+ {
+  "word": "saved",
+  "start": 2.14,
+  "end": 2.394
+ },
+ {
+  "word": "one",
+  "start": 2.434,
+  "end": 2.603
+ },
+ {
+  "word": "hundred",
+  "start": 2.643,
+  "end": 2.981
+ },
+ {
+  "word": "and",
+  "start": 3.021,
+  "end": 3.19
+ },
+ {
+  "word": "ninety-four",
+  "start": 3.23,
+  "end": 3.737
+ },
+ {
+  "word": "soldiers.",
+  "start": 3.777,
+  "end": 4.2
+ },
+ {
+  "word": "Cher",
+  "start": 4.2,
+  "end": 4.416
+ },
+ {
+  "word": "Ami,",
+  "start": 4.456,
+  "end": 4.673
+ },
+ {
+  "word": "French",
+  "start": 4.713,
+  "end": 5.017
+ },
+ {
+  "word": "for",
+  "start": 5.057,
+  "end": 5.23
+ },
+ {
+  "word": "dear",
+  "start": 5.27,
+  "end": 5.487
+ },
+ {
+  "word": "friend,",
+  "start": 5.527,
+  "end": 5.873
+ },
+ {
+  "word": "was",
+  "start": 5.913,
+  "end": 6.087
+ },
+ {
+  "word": "a",
+  "start": 6.127,
+  "end": 6.213
+ },
+ {
+  "word": "homing",
+  "start": 6.253,
+  "end": 6.557
+ },
+ {
+  "word": "pigeon",
+  "start": 6.597,
+  "end": 6.9
+ },
+ {
+  "word": "serving",
+  "start": 6.94,
+  "end": 7.287
+ },
+ {
+  "word": "with",
+  "start": 7.327,
+  "end": 7.544
+ },
+ {
+  "word": "American",
+  "start": 7.584,
+  "end": 7.974
+ },
+ {
+  "word": "troops",
+  "start": 8.014,
+  "end": 8.317
+ },
+ {
+  "word": "in",
+  "start": 8.357,
+  "end": 8.487
+ },
+ {
+  "word": "France.",
+  "start": 8.527,
+  "end": 8.874
+ },
+ {
+  "word": "In",
+  "start": 8.874,
+  "end": 8.995
+ },
+ {
+  "word": "October",
+  "start": 9.035,
+  "end": 9.359
+ },
+ {
+  "word": "nineteen",
+  "start": 9.399,
+  "end": 9.763
+ },
+ {
+  "word": "eighteen,",
+  "start": 9.803,
+  "end": 10.207
+ },
+ {
+  "word": "the",
+  "start": 10.247,
+  "end": 10.409
+ },
+ {
+  "word": "Lost",
+  "start": 10.449,
+  "end": 10.651
+ },
+ {
+  "word": "Battalion",
+  "start": 10.691,
+  "end": 11.096
+ },
+ {
+  "word": "was",
+  "start": 11.136,
+  "end": 11.298
+ },
+ {
+  "word": "trapped",
+  "start": 11.338,
+  "end": 11.661
+ },
+ {
+  "word": "in",
+  "start": 11.701,
+  "end": 11.823
+ },
+ {
+  "word": "the",
+  "start": 11.863,
+  "end": 12.024
+ },
+ {
+  "word": "Argonne",
+  "start": 12.064,
+  "end": 12.388
+ },
+ {
+  "word": "Forest,",
+  "start": 12.428,
+  "end": 12.752
+ },
+ {
+  "word": "cut",
+  "start": 12.792,
+  "end": 12.953
+ },
+ {
+  "word": "off",
+  "start": 12.993,
+  "end": 13.155
+ },
+ {
+  "word": "and",
+  "start": 13.195,
+  "end": 13.357
+ },
+ {
+  "word": "surrounded.",
+  "start": 13.397,
+  "end": 13.882
+ },
+ {
+  "word": "Worse,",
+  "start": 13.882,
+  "end": 14.149
+ },
+ {
+  "word": "their",
+  "start": 14.189,
+  "end": 14.417
+ },
+ {
+  "word": "own",
+  "start": 14.457,
+  "end": 14.609
+ },
+ {
+  "word": "artillery",
+  "start": 14.649,
+  "end": 15.029
+ },
+ {
+  "word": "was",
+  "start": 15.069,
+  "end": 15.221
+ },
+ {
+  "word": "shelling",
+  "start": 15.261,
+  "end": 15.604
+ },
+ {
+  "word": "the",
+  "start": 15.644,
+  "end": 15.796
+ },
+ {
+  "word": "ravine",
+  "start": 15.836,
+  "end": 16.102
+ },
+ {
+  "word": "where",
+  "start": 16.142,
+  "end": 16.37
+ },
+ {
+  "word": "they",
+  "start": 16.41,
+  "end": 16.6
+ },
+ {
+  "word": "hid,",
+  "start": 16.64,
+  "end": 16.831
+ },
+ {
+  "word": "and",
+  "start": 16.871,
+  "end": 17.023
+ },
+ {
+  "word": "no",
+  "start": 17.063,
+  "end": 17.177
+ },
+ {
+  "word": "radio",
+  "start": 17.217,
+  "end": 17.445
+ },
+ {
+  "word": "could",
+  "start": 17.485,
+  "end": 17.713
+ },
+ {
+  "word": "reach",
+  "start": 17.753,
+  "end": 17.981
+ },
+ {
+  "word": "them.",
+  "start": 18.021,
+  "end": 18.25
+ },
+ {
+  "word": "Major",
+  "start": 18.25,
+  "end": 18.49
+ },
+ {
+  "word": "Whittlesey",
+  "start": 18.53,
+  "end": 18.972
+ },
+ {
+  "word": "wrote",
+  "start": 19.012,
+  "end": 19.253
+ },
+ {
+  "word": "a",
+  "start": 19.293,
+  "end": 19.373
+ },
+ {
+  "word": "desperate",
+  "start": 19.413,
+  "end": 19.815
+ },
+ {
+  "word": "note:",
+  "start": 19.855,
+  "end": 20.096
+ },
+ {
+  "word": "we",
+  "start": 20.136,
+  "end": 20.256
+ },
+ {
+  "word": "are",
+  "start": 20.296,
+  "end": 20.457
+ },
+ {
+  "word": "being",
+  "start": 20.497,
+  "end": 20.738
+ },
+ {
+  "word": "shelled",
+  "start": 20.778,
+  "end": 21.099
+ },
+ {
+  "word": "by",
+  "start": 21.139,
+  "end": 21.26
+ },
+ {
+  "word": "our",
+  "start": 21.3,
+  "end": 21.46
+ },
+ {
+  "word": "own",
+  "start": 21.5,
+  "end": 21.661
+ },
+ {
+  "word": "artillery.",
+  "start": 21.701,
+  "end": 22.142
+ },
+ {
+  "word": "Please",
+  "start": 22.142,
+  "end": 22.76
+ },
+ {
+  "word": "stop.",
+  "start": 22.8,
+  "end": 23.33
+ },
+ {
+  "word": "He",
+  "start": 23.33,
+  "end": 23.479
+ },
+ {
+  "word": "tied",
+  "start": 23.519,
+  "end": 23.768
+ },
+ {
+  "word": "it",
+  "start": 23.808,
+  "end": 23.957
+ },
+ {
+  "word": "in",
+  "start": 23.997,
+  "end": 24.146
+ },
+ {
+  "word": "a",
+  "start": 24.186,
+  "end": 24.286
+ },
+ {
+  "word": "tiny",
+  "start": 24.326,
+  "end": 24.574
+ },
+ {
+  "word": "capsule",
+  "start": 24.614,
+  "end": 25.012
+ },
+ {
+  "word": "to",
+  "start": 25.052,
+  "end": 25.202
+ },
+ {
+  "word": "Cher",
+  "start": 25.242,
+  "end": 25.49
+ },
+ {
+  "word": "Ami's",
+  "start": 25.53,
+  "end": 25.829
+ },
+ {
+  "word": "leg,",
+  "start": 25.869,
+  "end": 26.118
+ },
+ {
+  "word": "his",
+  "start": 26.158,
+  "end": 26.357
+ },
+ {
+  "word": "last",
+  "start": 26.397,
+  "end": 26.645
+ },
+ {
+  "word": "pigeon.",
+  "start": 26.685,
+  "end": 27.083
+ },
+ {
+  "word": "Cher",
+  "start": 27.083,
+  "end": 27.326
+ },
+ {
+  "word": "Ami",
+  "start": 27.366,
+  "end": 27.561
+ },
+ {
+  "word": "rose",
+  "start": 27.601,
+  "end": 27.844
+ },
+ {
+  "word": "through",
+  "start": 27.884,
+  "end": 28.272
+ },
+ {
+  "word": "the",
+  "start": 28.312,
+  "end": 28.507
+ },
+ {
+  "word": "trees,",
+  "start": 28.547,
+  "end": 28.887
+ },
+ {
+  "word": "was",
+  "start": 28.927,
+  "end": 29.121
+ },
+ {
+  "word": "shot,",
+  "start": 29.161,
+  "end": 29.453
+ },
+ {
+  "word": "fell,",
+  "start": 29.493,
+  "end": 29.784
+ },
+ {
+  "word": "then",
+  "start": 29.824,
+  "end": 30.067
+ },
+ {
+  "word": "somehow",
+  "start": 30.107,
+  "end": 30.496
+ },
+ {
+  "word": "climbed",
+  "start": 30.536,
+  "end": 30.925
+ },
+ {
+  "word": "back",
+  "start": 30.965,
+  "end": 31.208
+ },
+ {
+  "word": "into",
+  "start": 31.248,
+  "end": 31.491
+ },
+ {
+  "word": "the",
+  "start": 31.531,
+  "end": 31.725
+ },
+ {
+  "word": "sky.",
+  "start": 31.765,
+  "end": 32.008
+ },
+ {
+  "word": "Luckily,",
+  "start": 32.008,
+  "end": 32.489
+ },
+ {
+  "word": "the",
+  "start": 32.529,
+  "end": 32.743
+ },
+ {
+  "word": "message",
+  "start": 32.783,
+  "end": 33.211
+ },
+ {
+  "word": "stayed",
+  "start": 33.251,
+  "end": 33.625
+ },
+ {
+  "word": "attached.",
+  "start": 33.665,
+  "end": 34.2
+ },
+ {
+  "word": "Unluckily,",
+  "start": 34.2,
+  "end": 34.74
+ },
+ {
+  "word": "his",
+  "start": 34.78,
+  "end": 34.976
+ },
+ {
+  "word": "wounded",
+  "start": 35.016,
+  "end": 35.409
+ },
+ {
+  "word": "leg",
+  "start": 35.449,
+  "end": 35.645
+ },
+ {
+  "word": "was",
+  "start": 35.685,
+  "end": 35.882
+ },
+ {
+  "word": "hanging",
+  "start": 35.922,
+  "end": 36.315
+ },
+ {
+  "word": "by",
+  "start": 36.355,
+  "end": 36.502
+ },
+ {
+  "word": "almost",
+  "start": 36.542,
+  "end": 36.886
+ },
+ {
+  "word": "nothing.",
+  "start": 36.926,
+  "end": 37.367
+ },
+ {
+  "word": "For",
+  "start": 37.367,
+  "end": 37.515
+ },
+ {
+  "word": "twenty-five",
+  "start": 37.555,
+  "end": 37.999
+ },
+ {
+  "word": "minutes",
+  "start": 38.039,
+  "end": 38.335
+ },
+ {
+  "word": "he",
+  "start": 38.375,
+  "end": 38.486
+ },
+ {
+  "word": "flew",
+  "start": 38.526,
+  "end": 38.711
+ },
+ {
+  "word": "twenty-five",
+  "start": 38.751,
+  "end": 39.195
+ },
+ {
+  "word": "miles",
+  "start": 39.235,
+  "end": 39.457
+ },
+ {
+  "word": "home,",
+  "start": 39.497,
+  "end": 39.719
+ },
+ {
+  "word": "one",
+  "start": 39.759,
+  "end": 39.907
+ },
+ {
+  "word": "mile",
+  "start": 39.947,
+  "end": 40.132
+ },
+ {
+  "word": "every",
+  "start": 40.172,
+  "end": 40.394
+ },
+ {
+  "word": "minute.",
+  "start": 40.434,
+  "end": 40.73
+ },
+ {
+  "word": "It",
+  "start": 40.73,
+  "end": 40.849
+ },
+ {
+  "word": "is",
+  "start": 40.889,
+  "end": 41.007
+ },
+ {
+  "word": "like",
+  "start": 41.047,
+  "end": 41.243
+ },
+ {
+  "word": "a",
+  "start": 41.283,
+  "end": 41.362
+ },
+ {
+  "word": "text",
+  "start": 41.402,
+  "end": 41.599
+ },
+ {
+  "word": "message",
+  "start": 41.639,
+  "end": 41.954
+ },
+ {
+  "word": "with",
+  "start": 41.994,
+  "end": 42.191
+ },
+ {
+  "word": "wings,",
+  "start": 42.231,
+  "end": 42.506
+ },
+ {
+  "word": "except",
+  "start": 42.546,
+  "end": 42.822
+ },
+ {
+  "word": "the",
+  "start": 42.862,
+  "end": 43.019
+ },
+ {
+  "word": "phone",
+  "start": 43.059,
+  "end": 43.295
+ },
+ {
+  "word": "is",
+  "start": 43.335,
+  "end": 43.453
+ },
+ {
+  "word": "brave,",
+  "start": 43.493,
+  "end": 43.769
+ },
+ {
+  "word": "feathered,",
+  "start": 43.809,
+  "end": 44.242
+ },
+ {
+  "word": "and",
+  "start": 44.282,
+  "end": 44.439
+ },
+ {
+  "word": "determined",
+  "start": 44.479,
+  "end": 44.912
+ },
+ {
+  "word": "to",
+  "start": 44.952,
+  "end": 45.07
+ },
+ {
+  "word": "get",
+  "start": 45.11,
+  "end": 45.268
+ },
+ {
+  "word": "home.",
+  "start": 45.308,
+  "end": 45.544
+ },
+ {
+  "word": "At",
+  "start": 45.544,
+  "end": 45.679
+ },
+ {
+  "word": "headquarters,",
+  "start": 45.719,
+  "end": 46.349
+ },
+ {
+  "word": "soldiers",
+  "start": 46.389,
+  "end": 46.793
+ },
+ {
+  "word": "found",
+  "start": 46.833,
+  "end": 47.103
+ },
+ {
+  "word": "the",
+  "start": 47.143,
+  "end": 47.323
+ },
+ {
+  "word": "note,",
+  "start": 47.363,
+  "end": 47.633
+ },
+ {
+  "word": "and",
+  "start": 47.673,
+  "end": 47.853
+ },
+ {
+  "word": "the",
+  "start": 47.893,
+  "end": 48.073
+ },
+ {
+  "word": "shelling",
+  "start": 48.113,
+  "end": 48.518
+ },
+ {
+  "word": "stopped.",
+  "start": 48.558,
+  "end": 48.963
+ },
+ {
+  "word": "Days",
+  "start": 48.963,
+  "end": 49.172
+ },
+ {
+  "word": "later,",
+  "start": 49.212,
+  "end": 49.506
+ },
+ {
+  "word": "one",
+  "start": 49.546,
+  "end": 49.714
+ },
+ {
+  "word": "hundred",
+  "start": 49.754,
+  "end": 50.09
+ },
+ {
+  "word": "and",
+  "start": 50.13,
+  "end": 50.298
+ },
+ {
+  "word": "ninety-four",
+  "start": 50.338,
+  "end": 50.841
+ },
+ {
+  "word": "men",
+  "start": 50.881,
+  "end": 51.049
+ },
+ {
+  "word": "walked",
+  "start": 51.089,
+  "end": 51.383
+ },
+ {
+  "word": "out",
+  "start": 51.423,
+  "end": 51.591
+ },
+ {
+  "word": "of",
+  "start": 51.631,
+  "end": 51.757
+ },
+ {
+  "word": "the",
+  "start": 51.797,
+  "end": 51.965
+ },
+ {
+  "word": "forest",
+  "start": 52.005,
+  "end": 52.299
+ },
+ {
+  "word": "alive.",
+  "start": 52.339,
+  "end": 52.632
+ },
+ {
+  "word": "France",
+  "start": 52.632,
+  "end": 52.915
+ },
+ {
+  "word": "awarded",
+  "start": 52.955,
+  "end": 53.279
+ },
+ {
+  "word": "Cher",
+  "start": 53.319,
+  "end": 53.521
+ },
+ {
+  "word": "Ami",
+  "start": 53.561,
+  "end": 53.722
+ },
+ {
+  "word": "the",
+  "start": 53.762,
+  "end": 53.924
+ },
+ {
+  "word": "Croix",
+  "start": 53.964,
+  "end": 54.207
+ },
+ {
+  "word": "de",
+  "start": 54.247,
+  "end": 54.368
+ },
+ {
+  "word": "Guerre,",
+  "start": 54.408,
+  "end": 54.731
+ },
+ {
+  "word": "and",
+  "start": 54.771,
+  "end": 54.933
+ },
+ {
+  "word": "medics",
+  "start": 54.973,
+  "end": 55.256
+ },
+ {
+  "word": "nursed",
+  "start": 55.296,
+  "end": 55.579
+ },
+ {
+  "word": "the",
+  "start": 55.619,
+  "end": 55.78
+ },
+ {
+  "word": "little",
+  "start": 55.82,
+  "end": 56.103
+ },
+ {
+  "word": "hero.",
+  "start": 56.143,
+  "end": 56.386
+ },
+ {
+  "word": "He",
+  "start": 56.386,
+  "end": 56.524
+ },
+ {
+  "word": "died",
+  "start": 56.564,
+  "end": 56.794
+ },
+ {
+  "word": "in",
+  "start": 56.834,
+  "end": 56.972
+ },
+ {
+  "word": "nineteen",
+  "start": 57.012,
+  "end": 57.426
+ },
+ {
+  "word": "nineteen,",
+  "start": 57.466,
+  "end": 57.926
+ },
+ {
+  "word": "and",
+  "start": 57.966,
+  "end": 58.15
+ },
+ {
+  "word": "today",
+  "start": 58.19,
+  "end": 58.466
+ },
+ {
+  "word": "he",
+  "start": 58.506,
+  "end": 58.644
+ },
+ {
+  "word": "rests",
+  "start": 58.684,
+  "end": 58.96
+ },
+ {
+  "word": "at",
+  "start": 59.0,
+  "end": 59.138
+ },
+ {
+  "word": "the",
+  "start": 59.178,
+  "end": 59.362
+ },
+ {
+  "word": "Smithsonian.",
+  "start": 59.402,
+  "end": 60.0
+ },
+ {
+  "word": "The",
+  "start": 60.0,
+  "end": 60.163
+ },
+ {
+  "word": "smallest",
+  "start": 60.203,
+  "end": 60.57
+ },
+ {
+  "word": "messenger",
+  "start": 60.61,
+  "end": 61.018
+ },
+ {
+  "word": "on",
+  "start": 61.058,
+  "end": 61.18
+ },
+ {
+  "word": "the",
+  "start": 61.22,
+  "end": 61.383
+ },
+ {
+  "word": "battlefield",
+  "start": 61.423,
+  "end": 61.912
+ },
+ {
+  "word": "had",
+  "start": 61.952,
+  "end": 62.115
+ },
+ {
+  "word": "carried",
+  "start": 62.155,
+  "end": 62.481
+ },
+ {
+  "word": "the",
+  "start": 62.521,
+  "end": 62.684
+ },
+ {
+  "word": "biggest",
+  "start": 62.724,
+  "end": 63.051
+ },
+ {
+  "word": "message",
+  "start": 63.091,
+  "end": 63.417
+ },
+ {
+  "word": "of",
+  "start": 63.457,
+  "end": 63.579
+ },
+ {
+  "word": "all:",
+  "start": 63.619,
+  "end": 63.823
+ },
+ {
+  "word": "stop,",
+  "start": 63.863,
+  "end": 64.108
+ },
+ {
+  "word": "we",
+  "start": 64.148,
+  "end": 64.27
+ },
+ {
+  "word": "are",
+  "start": 64.31,
+  "end": 64.473
+ },
+ {
+  "word": "here.",
+  "start": 64.513,
+  "end": 64.758
+ }
+]

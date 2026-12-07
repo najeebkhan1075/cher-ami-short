@@ -1,0 +1,126 @@
+{
+ "full_duration": 64.757542,
+ "sentence_sum_raw": 68.789042,
+ "scale": 0.9413932817962489,
+ "sentences": [
+  {
+   "sentence": "A wounded pigeon flew twenty-five miles and saved one hundred and ninety-four soldiers.",
+   "start": 0.0,
+   "end": 4.2,
+   "duration": 4.2,
+   "words": 13
+  },
+  {
+   "sentence": "Cher Ami, French for dear friend, was a homing pigeon serving with American troops in France.",
+   "start": 4.2,
+   "end": 8.874,
+   "duration": 4.674,
+   "words": 16
+  },
+  {
+   "sentence": "In October nineteen eighteen, the Lost Battalion was trapped in the Argonne Forest, cut off and surrounded.",
+   "start": 8.874,
+   "end": 13.882,
+   "duration": 5.009,
+   "words": 17
+  },
+  {
+   "sentence": "Worse, their own artillery was shelling the ravine where they hid, and no radio could reach them.",
+   "start": 13.882,
+   "end": 18.25,
+   "duration": 4.367,
+   "words": 17
+  },
+  {
+   "sentence": "Major Whittlesey wrote a desperate note: we are being shelled by our own artillery.",
+   "start": 18.25,
+   "end": 22.142,
+   "duration": 3.893,
+   "words": 14
+  },
+  {
+   "sentence": "Please stop.",
+   "start": 22.142,
+   "end": 23.33,
+   "duration": 1.187,
+   "words": 2
+  },
+  {
+   "sentence": "He tied it in a tiny capsule to Cher Ami's leg, his last pigeon.",
+   "start": 23.33,
+   "end": 27.083,
+   "duration": 3.753,
+   "words": 14
+  },
+  {
+   "sentence": "Cher Ami rose through the trees, was shot, fell, then somehow climbed back into the sky.",
+   "start": 27.083,
+   "end": 32.008,
+   "duration": 4.925,
+   "words": 16
+  },
+  {
+   "sentence": "Luckily, the message stayed attached.",
+   "start": 32.008,
+   "end": 34.2,
+   "duration": 2.191,
+   "words": 5
+  },
+  {
+   "sentence": "Unluckily, his wounded leg was hanging by almost nothing.",
+   "start": 34.2,
+   "end": 37.367,
+   "duration": 3.168,
+   "words": 9
+  },
+  {
+   "sentence": "For twenty-five minutes he flew twenty-five miles home, one mile every minute.",
+   "start": 37.367,
+   "end": 40.73,
+   "duration": 3.363,
+   "words": 12
+  },
+  {
+   "sentence": "It is like a text message with wings, except the phone is brave, feathered, and determined to get home.",
+   "start": 40.73,
+   "end": 45.544,
+   "duration": 4.813,
+   "words": 19
+  },
+  {
+   "sentence": "At headquarters, soldiers found the note, and the shelling stopped.",
+   "start": 45.544,
+   "end": 48.963,
+   "duration": 3.419,
+   "words": 10
+  },
+  {
+   "sentence": "Days later, one hundred and ninety-four men walked out of the forest alive.",
+   "start": 48.963,
+   "end": 52.632,
+   "duration": 3.67,
+   "words": 13
+  },
+  {
+   "sentence": "France awarded Cher Ami the Croix de Guerre, and medics nursed the little hero.",
+   "start": 52.632,
+   "end": 56.386,
+   "duration": 3.753,
+   "words": 14
+  },
+  {
+   "sentence": "He died in nineteen nineteen, and today he rests at the Smithsonian.",
+   "start": 56.386,
+   "end": 60.0,
+   "duration": 3.614,
+   "words": 12
+  },
+  {
+   "sentence": "The smallest messenger on the battlefield had carried the biggest message of all: stop, we are here.",
+   "start": 60.0,
+   "end": 64.758,
+   "duration": 4.758,
+   "words": 17
+  }
+ ]
+}
