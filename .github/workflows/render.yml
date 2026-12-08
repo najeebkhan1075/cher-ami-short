@@ -1,0 +1,119 @@
+name: Render Cher Ami (2K)
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    name: range ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - { name: "00", start: "0", end: "97", range: "0-97" }
+          - { name: "01", start: "98", end: "195", range: "98-195" }
+          - { name: "02", start: "196", end: "293", range: "196-293" }
+          - { name: "03", start: "294", end: "391", range: "294-391" }
+          - { name: "04", start: "392", end: "489", range: "392-489" }
+          - { name: "05", start: "490", end: "587", range: "490-587" }
+          - { name: "06", start: "588", end: "685", range: "588-685" }
+          - { name: "07", start: "686", end: "783", range: "686-783" }
+          - { name: "08", start: "784", end: "881", range: "784-881" }
+          - { name: "09", start: "882", end: "979", range: "882-979" }
+          - { name: "10", start: "980", end: "1077", range: "980-1077" }
+          - { name: "11", start: "1078", end: "1175", range: "1078-1175" }
+          - { name: "12", start: "1176", end: "1273", range: "1176-1273" }
+          - { name: "13", start: "1274", end: "1371", range: "1274-1371" }
+          - { name: "14", start: "1372", end: "1469", range: "1372-1469" }
+          - { name: "15", start: "1470", end: "1567", range: "1470-1567" }
+          - { name: "16", start: "1568", end: "1665", range: "1568-1665" }
+          - { name: "17", start: "1666", end: "1763", range: "1666-1763" }
+          - { name: "18", start: "1764", end: "1861", range: "1764-1861" }
+          - { name: "19", start: "1862", end: "1942", range: "1862-1942" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install dependencies
+        working-directory: remotion
+        run: npm ci
+      - name: Install Chrome Headless Shell
+        working-directory: remotion
+        run: |
+          npx remotion browser ensure
+          BIN=$(find ~/.cache/remotion -name chrome-headless-shell -type f 2>/dev/null | head -1 || true)
+          if [ -n "$BIN" ]; then echo "CHROME_BIN=$BIN" >> "$GITHUB_ENV"; echo "chrome: $BIN"; fi
+      - name: Render frames ${{ matrix.range }} (env mode)
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
+        run: node scripts/render-frames.mjs
+      - name: Upload frames backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.name }}
+          path: remotion/out/frames/
+          retention-days: 7
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Encode range to mp4
+        working-directory: remotion
+        env:
+          START: ${{ matrix.start }}
+          END: ${{ matrix.end }}
+        run: |
+          # image2 demuxer: -framerate 30 BEFORE -i, frames are %05d.jpeg
+          COUNT=$((END - START + 1))
+          ffmpeg -y -v error -framerate 30 -start_number "$START" -i out/frames/%05d.jpeg -frames:v "$COUNT" -c:v libx264 -crf 16 -pix_fmt yuv420p "range-${{ matrix.name }}.mp4"
+          GOT=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=noprint_wrappers=1:nokey=1 "range-${{ matrix.name }}.mp4" | tr -dc '0-9')
+          echo "range ${{ matrix.range }} encoded, frames=$GOT"
+          test "$GOT" = "$COUNT"
+      - name: Upload range mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: range-${{ matrix.name }}
+          path: remotion/range-${{ matrix.name }}.mp4
+          retention-days: 7
+  stitch:
+    name: stitch + mux + QA
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Check the audio mix exists
+        run: |
+          test -f audio/mix.wav || { echo "ERROR: audio/mix.wav not built yet"; exit 1; }
+      - name: Download all range mp4s
+        uses: actions/download-artifact@v4
+        with:
+          pattern: range-*
+          merge-multiple: true
+          path: ranges
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Concatenate, mux audio, QA
+        run: |
+          python3 -m pip install -q numpy pillow
+          ls "$PWD"/ranges/range-*.mp4 | sort | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
+          ffmpeg -y -v error -f concat -safe 0 -i /tmp/concat.txt -c copy silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k cher-ami-video.mp4
+          ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,width,height,r_frame_rate -show_entries format=duration,size -of default=nw=1 cher-ami-video.mp4
+          python3 remotion/scripts/short_qa.py cher-ami-video.mp4 out/cher-ami/qa shots.json
+      - name: Upload final mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: cher-ami-final
+          path: cher-ami-video.mp4
+          retention-days: 7
